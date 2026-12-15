@@ -23,8 +23,8 @@
       </p>
       <br />
       &nbsp; <img src="https://img.shields.io/badge/FORMAÇÃO-ADS-A855F7?style=for-the-badge" alt="Formação em Análise e Desenvolvimento de Sistemas" />
-      <img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO-A855F7?style=for-the-badge" alt="Foco" />
-      <img src="https://img.shields.io/badge/STATUS-EVOLUINDO-9333EA?style=for-the-badge" alt="Status" /> &nbsp;
+      &nbsp; <img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO-A855F7?style=for-the-badge" alt="Foco" />
+      &nbsp; <img src="https://img.shields.io/badge/STATUS-EVOLUINDO-9333EA?style=for-the-badge" alt="Status" /> &nbsp;
     </td>
     <td width="40%" align="center" valign="middle">
       <pre>
