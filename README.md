@@ -14,12 +14,12 @@
   <tr>
     <td width="60%" valign="middle">
       <p>
-        &nbsp; Olá! Sou Mariana, desenvolvedora de software com maior interesse
-        em &nbsp; desenvolvimento back-end e dados, buscando aprimorar minhas
-        habilidades &nbsp; por meio de estudos e projetos práticos.
+        Olá! Sou Mariana, desenvolvedora de software com maior interesse
+        em desenvolvimento back-end e dados, buscando aprimorar minhas
+        habilidades por meio de estudos e projetos práticos.
         <br />
-        <br> &nbsp; Trabalho com tecnologias como Java, Python, SQL e JavaScript, sempre
-        &nbsp; explorando novas possibilidades e buscando melhorar cada dia mais.
+        <br> Trabalho com tecnologias como Java, Python, SQL e JavaScript, sempre
+        explorando novas possibilidades e buscando melhorar cada dia mais.
       </p>
       <br />
       &nbsp; <img src="https://img.shields.io/badge/FORMAÇÃO-ADS-A855F7?style=for-the-badge" alt="Formação em Análise e Desenvolvimento de Sistemas" />
