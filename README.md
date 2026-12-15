@@ -16,7 +16,7 @@
       <p>
         &nbsp; Olá! Sou Mariana, desenvolvedora de software com maior interesse
         em <br> &nbsp; desenvolvimento back-end e dados, buscando aprimorar minhas
-        habilidades por &nbsp; meio de estudos e projetos práticos.
+        <br> &nbsp; habilidades por meio de estudos e projetos práticos.
         <br />
         <br> &nbsp; Trabalho com tecnologias como Java, Python, SQL e JavaScript, sempre
         <br> &nbsp; explorando novas possibilidades e buscando melhorar cada dia mais.
