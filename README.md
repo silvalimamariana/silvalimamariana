@@ -10,7 +10,7 @@
 
 <table>
   <tr>
-    <td width="600" valign="center">
+    <td valign="center">
       <p>
         Olá! Sou Mariana, desenvolvedora de software formada em Análise e Desenvolvimento de Sistemas e tenho maior interesse em back-end e dados.
         <br />
@@ -20,7 +20,7 @@
       &nbsp; <img src="https://img.shields.io/badge/FORMAÇÃO-ADS-A855F7?style=for-the-badge" alt="Formação em Análise e Desenvolvimento de Sistemas" />
       &nbsp; <img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO-A855F7?style=for-the-badge" alt="Foco" />
     </td>
-    <td width="400" align="center" valign="middle">
+    <td align="center" valign="middle">
       <pre>
 ⠀⠀⠀⠀⠲⠂⠀⠀⠀⣀⡤⠶⠖⠛⠛⠛⠲⠶⣤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⢀⣴⠟⠉⠀⢀⣀⣤⣤⣀⣀⠀⠀⠉⠻⣦⠀⠀⠀⠀⠀⠀⠀⠠⣤⠀
@@ -48,18 +48,18 @@
 <h3 align="center"> > tecnologias e ferramentas_ </h3> <br>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/python/white" width="40" height="40" alt="Python" />&nbsp;&nbsp;
-  <img src="https://api.iconify.design/mdi/language-java.svg?color=white" width="40" height="40" alt="Java" />&nbsp;&nbsp;
-  <img src="https://api.iconify.design/mdi/database.svg?color=white" width="40" height="40" alt="SQL" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql/white" width="40" height="40" alt="MySQL" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/javascript/white" width="40" height="40" alt="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/html5/white" width="40" height="40" alt="HTML5" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/css/white" width="40" height="40" alt="CSS" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/dart/white" width="40" height="40" alt="Dart" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/kotlin/white" width="40" height="40" alt="Kotlin" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/figma/white" width="40" height="40" alt="Figma" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/git/white" width="40" height="40" alt="Git" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/github/white" width="40" height="40" alt="GitHub" />
+  <img src="https://cdn.simpleicons.org/python/C084FC" width="40" height="40" alt="Python" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/language-java.svg?color=%23C084FC" width="40" height="40" alt="Java" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/database.svg?color=%23C084FC" width="40" height="40" alt="SQL" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/C084FC" width="40" height="40" alt="MySQL" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/C084FC" width="40" height="40" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/html5/C084FC" width="40" height="40" alt="HTML5" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/css/C084FC" width="40" height="40" alt="CSS" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/dart/C084FC" width="40" height="40" alt="Dart" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/kotlin/C084FC" width="40" height="40" alt="Kotlin" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/figma/C084FC" width="40" height="40" alt="Figma" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/C084FC" width="40" height="40" alt="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/C084FC" width="40" height="40" alt="GitHub" />
 </p>
 
 <p align="center">
