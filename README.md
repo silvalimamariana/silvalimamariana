@@ -8,34 +8,20 @@
 
 <h3 align="center"> > sobre mim_ </h3> <br>
 
-<table>
+<table width="100%">
   <tr>
-    <td valign="center">
+    <td width="65%" valign="middle">
       <p>
         Olá! Sou Mariana, desenvolvedora de software formada em Análise e Desenvolvimento de Sistemas e tenho maior interesse em back-end e dados.
-        <br />
+        <br/>
         <br> Possuo conhecimento em tecnologias como Java, Python, SQL e JavaScript, sempre explorando novas possibilidades e buscando melhorar a cada dia.
       </p>
       <br />
-      &nbsp; <img src="https://img.shields.io/badge/FORMAÇÃO-ADS-A855F7?style=for-the-badge" alt="Formação em Análise e Desenvolvimento de Sistemas" />
-      &nbsp; <img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO-A855F7?style=for-the-badge" alt="Foco" />
+      <img src="https://img.shields.io/badge/FORMAÇÃO-ADS-A855F7?style=for-the-badge" alt="Formação em Análise e Desenvolvimento de Sistemas" />
+      <img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO-A855F7?style=for-the-badge" alt="Foco" />
     </td>
-    <td align="center" valign="middle">
-      <pre>
-⠀⠀⠀⠀⠲⠂⠀⠀⠀⣀⡤⠶⠖⠛⠛⠛⠲⠶⣤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⢀⣴⠟⠉⠀⢀⣀⣤⣤⣀⣀⠀⠀⠉⠻⣦⠀⠀⠀⠀⠀⠀⠀⠠⣤⠀
-⠀⠀⠀⠀⠀⢠⡟⠁⠀⠀⠞⠉⠀⠀⠀⠀⠉⠉⠀⠀⠀⠈⢷⡀⠀⠀⢠⢤⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⣼⠃⠀⠀⠀⠀⠀⢤⠄⠀⠀⣠⡀⠀⠀⠀⠀⠈⣷⠀⠀⠈⠊⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⣿⡀⣠⡶⠶⣄⠀⠀⠀⣀⣀⠀⠀⠀⣤⠀⠀⠀⢹⡆⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠈⠙⢯⠀⠀⢸⣷⣶⠞⣋⠉⢳⣄⢀⣤⠶⢶⣀⣾⠁⠀⠀⠠⡶⠀⠀⠀
-⢠⣶⡄⠀⠀⠀⠀⣸⠀⢀⡼⠁⣹⡷⠃⠀⠀⢹⠋⠁⠀⡶⠙⠃⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠉⠀⠀⠀⢀⠴⠁⡴⢋⣴⢿⠋⠀⠀⠀⣀⠞⠀⣠⠞⠁⠀⠀⠀⠀⠀⠀⠀⣤⠀⠀
-⠀⢀⣄⠀⢰⠇⠀⠐⡇⠸⣧⠸⣄⠀⢀⡜⠁⠀⢸⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠁⠀⠘⣆⠀⠀⠹⡄⠙⣷⡹⡄⢸⡀⠀⠀⢸⡄⠀⠀⠀⠀⠀⠰⠆⠀⠀⠀⠀⠀
-⠀⠀⢀⡀⠀⠘⠂⠀⠀⡧⠐⠿⣱⠃⠀⢳⡀⠀⠀⢳⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠈⠁⠀⠀⠀⠠⠞⠁⢠⠞⠁⠀⠀⠀⠀⠀⢀⡼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠇⠀⠀⠀⠀⠀⠀⠰⠊⠀⠀⠀⠀⠀⠸⠂⠀⠀⠀⠀
-      </pre>
+    <td width="35%" align="center" valign="middle">
+      <br> <img src="ascii-mariana.svg" width="100%" alt="Ilustração em pontos de uma água-viva" /> <br>
     </td>
   </tr>
 </table>
