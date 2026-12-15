@@ -18,7 +18,7 @@
       </p>
       <br />
       <img src="https://img.shields.io/badge/FORMAÇÃO-ADS-A855F7?style=for-the-badge" alt="Formação em Análise e Desenvolvimento de Sistemas" />
-      <img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO-A855F7?style=for-the-badge" alt="Foco" />
+      &nbsp; <img src="https://img.shields.io/badge/FOCO-DESENVOLVIMENTO-A855F7?style=for-the-badge" alt="Foco" />
     </td>
     <td width="35%" align="center" valign="middle">
       <br> <img src="ascii-mariana.svg" width="100%" alt="Ilustração em pontos de uma água-viva" /> <br>
